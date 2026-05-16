@@ -191,7 +191,7 @@ University of Nigeria, Nsukka
 ORCID: [0009-0007-4682-6333](https://orcid.org/0009-0007-4682-6333)
 GitHub: [github.com/Ugoeze-Lucy](https://github.com/Ugoeze-Lucy)
 
-*Part of a 12-month self-directed Health Data Science curriculum.*
+
 *Related project: [Survey-weighted ANC utilization analysis using Nigeria DHS 2018](https://github.com/Ugoeze-Lucy)*
 
 ---
